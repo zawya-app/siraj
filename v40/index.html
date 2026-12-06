@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b130e"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"><title>سِراج</title></head>
+<body>
+<div id="app"><header id="top"><button id="back" class="ic" aria-label="رجوع">›</button><h1 id="title">سِراج</h1><span id="pts" class="gold"></span></header>
+<main id="view"></main>
+<div id="player" class="hide"><div id="pl-name"></div><div class="prow"><button id="pl-prev" class="ic">⏮</button><button id="pl-play" class="ic big">▶</button><button id="pl-next" class="ic">⏭</button><input id="pl-seek" type="range" min="0" max="1000" value="0" dir="ltr"><span id="pl-time" dir="ltr">0:00</span><button id="pl-stop">■ إيقاف</button></div></div>
+<nav id="tabs"></nav></div>
+<div id="toast"></div>
+<script src="version.js"></script><script src="data.js"></script><script src="prophets.js"></script><script src="prayer.js"></script><script src="app.js"></script><script src="topics.js"></script>
+<script>if('serviceWorker' in navigator&&!window.Native&&/^https?:/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</body></html>
