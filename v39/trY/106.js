@@ -1,0 +1,1 @@
+(window.TR=window.TR||{})['Y'+106]=["For the covenants (of security and safeguard enjoyed) by the Quraish,", "Their covenants (covering) journeys by winter and summer,-", "Let them adore the Lord of this House,", "Who provides them with food against hunger, and with security against fear (of danger)."];
