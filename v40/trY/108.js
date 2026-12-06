@@ -1,1 +1,0 @@
-(window.TR=window.TR||{})['Y'+108]=["To thee have We granted the Fount (of Abundance).", "Therefore to thy Lord turn in Prayer and Sacrifice.", "For he who hateth thee, he will be cut off (from Future Hope)."];

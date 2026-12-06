@@ -1,1 +1,0 @@
-(window.TR=window.TR||{})['P'+106]=["For the taming of Qureysh.", "For their taming (We cause) the caravans to set forth in winter and summer.", "So let them worship the Lord of this House,", "Who hath fed them against hunger and hath made them safe from fear."];

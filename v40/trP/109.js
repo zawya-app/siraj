@@ -1,1 +1,0 @@
-(window.TR=window.TR||{})['P'+109]=["Say: O disbelievers!", "I worship not that which ye worship;", "Nor worship ye that which I worship.", "And I shall not worship that which ye worship.", "Nor will ye worship that which I worship.", "Unto you your religion, and unto me my religion."];
