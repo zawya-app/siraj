@@ -1941,10 +1941,6 @@ VIEWS.home=function(v){
   +(hs?'<div class="lvl" style="margin-top:6px">'+esc(hs)+'</div>':'')
   +'<button class="btn alt sm" id="h38rh" style="margin-top:8px">بقية الأحاديث</button></div>';
  }
- h+='<div class="h38-card"><div class="row"><h4 class="sp" style="margin:0">صلوات اليوم</h4><span class="lvl">'+esc(S.city.n)+'</span></div>'
-  +P5.map(function(k){
-    return '<div class="h38-pt-row"><span style="font-size:15px;flex:1">'+PN[k]+'</span><span class="t" style="width:auto">'+f12(t[k])+'</span></div>'}).join('')
-  +'</div>';
  h+='<div class="h38-tiles" id="s-tiles">'
   +[['tasbih','t1','✿','المسبحة'],['adhkar','t2','✦','الأذكار'],['quran','t3','❖','القرآن'],['hifz','t4','◉','الحفظ'],['hijri','t5','☾','التقويم'],['goals','t6','★','نقاطي']]
     .map(function(x){return '<div class="h38-tile '+x[1]+'" data-go="'+x[0]+'"><i>'+x[2]+'</i><span>'+x[3]+'</span></div>'}).join('')
